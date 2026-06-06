@@ -1,0 +1,1090 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>
+        Desafío Final de Métodos Numéricos
+    </title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Fuentes -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- ========================= -->
+<!-- NAVBAR -->
+<!-- ========================= -->
+
+<nav class="navbar navbar-expand-lg navbar-dark custom-navbar fixed-top">
+
+    <div class="container">
+
+        <a class="navbar-brand logo" href="#inicio">
+
+            InvencibleInc
+
+        </a>
+
+        <button
+            class="navbar-toggler"
+            data-bs-toggle="collapse"
+            data-bs-target="#menu">
+
+            <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#inicio">Inicio</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#contexto">Contexto</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#objetivos">Objetivos</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#moduloA">Módulo A</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#moduloB">Módulo B</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#moduloC">Módulo C</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#moduloD">Módulo D</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#moduloE">Módulo E</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#moduloF">Módulo F</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#moduloG">Módulo G</a>
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+</nav>
+
+<!-- ========================= -->
+<!-- HERO -->
+<!-- ========================= -->
+
+<section id="inicio" class="hero">
+
+    <div class="container hero-content">
+
+        <span class="top-text">
+
+            MÉTODOS NUMÉRICOS • MODELADO • SIMULACIÓN
+
+        </span>
+
+        <h1>
+
+            DESAFÍO FINAL DE MÉTODOS NUMÉRICOS
+
+        </h1>
+
+        <h3>
+
+            Modelado inspirado en la Segunda Guerra Mundial
+            y su aplicación en escenarios contemporáneos
+            de Bolivia
+
+        </h3>
+
+        <p>
+
+            Proyecto interactivo que utiliza métodos numéricos
+            para analizar problemas de abastecimiento,
+            reservas estratégicas, precios, estabilidad social,
+            difusión de rumores y optimización de recursos.
+
+        </p>
+
+    </div>
+
+</section>
+
+<!-- ========================= -->
+<!-- CONTEXTO -->
+<!-- ========================= -->
+
+<section id="contexto" class="container py-5">
+
+    <h2 class="section-title">
+
+        Contexto del Proyecto
+
+    </h2>
+
+    <div class="modulo-card">
+
+        <p>
+
+            Durante la Segunda Guerra Mundial los métodos
+            numéricos fueron fundamentales para resolver
+            problemas relacionados con logística militar,
+            abastecimiento de combustible, transporte de
+            suministros y planificación estratégica.
+
+        </p>
+
+        <p>
+
+            Actualmente estos mismos modelos matemáticos
+            pueden aplicarse a fenómenos contemporáneos de
+            Bolivia, como la distribución de carburantes,
+            el incremento de precios, la escasez de productos,
+            los bloqueos de carreteras y la dinámica social.
+
+        </p>
+
+        <p>
+
+            Este proyecto demuestra cómo las matemáticas
+            permiten analizar escenarios complejos y apoyar
+            la toma de decisiones mediante simulaciones
+            computacionales.
+
+        </p>
+
+    </div>
+
+</section>
+
+<!-- ========================= -->
+<!-- OBJETIVOS -->
+<!-- ========================= -->
+
+<section id="objetivos" class="container py-5">
+
+    <h2 class="section-title">
+
+        Objetivos del Proyecto
+
+    </h2>
+
+    <div class="modulo-card">
+
+        <h4>Objetivo General</h4>
+
+        <p>
+
+            Aplicar métodos numéricos para modelar y analizar
+            escenarios de logística, economía y dinámica social
+            inspirados en situaciones reales.
+
+        </p>
+
+        <hr>
+
+        <h4>Objetivos Específicos</h4>
+
+        <ul>
+
+            <li>Resolver sistemas de ecuaciones lineales.</li>
+
+            <li>Encontrar raíces de ecuaciones no lineales.</li>
+
+            <li>Aplicar interpolación matemática.</li>
+
+            <li>Calcular integrales numéricas.</li>
+
+            <li>Resolver ecuaciones diferenciales.</li>
+
+            <li>Analizar estabilidad y sensibilidad.</li>
+
+            <li>Simular fenómenos sociales complejos.</li>
+
+        </ul>
+
+    </div>
+
+</section>
+
+<!-- AQUÍ PEGARÁS EL MÓDULO A -->
+<!-- ===================================================== -->
+<!-- MODULO A -->
+<!-- ===================================================== -->
+
+<section id="moduloA" class="container py-5">
+
+    <h2 class="section-title">
+        Módulo A — Distribución Estratégica de Recursos
+    </h2>
+
+    <div class="modulo-card">
+
+        <h4>¿Qué es?</h4>
+
+        <p>
+            Este módulo utiliza sistemas de ecuaciones lineales para modelar
+            la distribución de recursos entre diferentes regiones.
+            Cada ecuación representa restricciones de oferta,
+            demanda y capacidad de transporte.
+        </p>
+
+        <h4>Aplicación Histórica</h4>
+
+        <p>
+            Durante la Segunda Guerra Mundial los sistemas lineales fueron
+            utilizados para coordinar el transporte de combustible,
+            alimentos, municiones y suministros militares entre múltiples
+            frentes de combate.
+        </p>
+
+        <h4>Aplicación en Bolivia</h4>
+
+        <p>
+            El modelo permite analizar escenarios de distribución de
+            combustible, alimentos o productos básicos cuando existen
+            bloqueos, incremento de demanda o reducción de rutas de transporte.
+        </p>
+
+        <hr>
+
+        <h4>Problema Planteado</h4>
+
+        <p>
+            Tres plantas deben abastecer tres zonas del país.
+            El sistema matemático determinará la cantidad óptima
+            que debe enviarse para satisfacer la demanda.
+        </p>
+
+        <h4>Matriz de Coeficientes (A)</h4>
+
+        <div class="matrix-grid">
+
+            <input type="number" id="a11" value="10">
+            <input type="number" id="a12" value="2">
+            <input type="number" id="a13" value="1">
+
+            <input type="number" id="a21" value="1">
+            <input type="number" id="a22" value="5">
+            <input type="number" id="a23" value="1">
+
+            <input type="number" id="a31" value="2">
+            <input type="number" id="a32" value="3">
+            <input type="number" id="a33" value="10">
+
+        </div>
+
+        <br>
+
+        <h4>Vector de Demanda (B)</h4>
+
+        <div class="vector-grid">
+
+            <input type="number" id="b1" value="7">
+            <input type="number" id="b2" value="-8">
+            <input type="number" id="b3" value="6">
+
+        </div>
+
+        <br>
+
+        <h4>Método Numérico</h4>
+
+<select id="metodoA" class="form-select">
+
+    <option value="jacobi">Jacobi</option>
+    <option value="gauss">Gauss-Seidel</option>
+    <option value="sor">SOR</option>
+    <option value="lu">LU</option>
+    <option value="gradiente">Gradiente Conjugado</option>
+
+</select>
+        <br>
+
+        <button
+            class="btn btn-primary w-100"
+            onclick="resolverSistema()">
+
+            Resolver Simulación
+
+        </button>
+
+        <hr>
+
+        <h4>Preguntas que responde la simulación</h4>
+
+        <ul>
+
+            <li>¿Cuánto debe enviarse a cada zona?</li>
+
+            <li>¿Qué zona recibe más recursos?</li>
+
+            <li>¿Cómo afecta un cambio en la demanda?</li>
+
+            <li>¿La distribución es estable?</li>
+
+        </ul>
+
+        <hr>
+
+        <div id="resultadoA">
+
+            Esperando cálculo...
+
+        </div>
+
+        <br>
+
+        <canvas id="graficoA"></canvas>
+
+        <hr>
+
+        <h4>Conclusión Automática</h4>
+
+        <div id="conclusionA">
+
+            Aún no se ha ejecutado la simulación.
+
+        </div>
+
+    </div>
+
+</section>
+<!-- AQUÍ PEGARÁS EL MÓDULO B -->
+<section id="moduloB" class="container py-5">
+
+    <h2 class="section-title">
+        Módulo B — Vaciado Crítico de Reservas de Carburantes
+    </h2>
+
+    <div class="modulo-card">
+
+        <h4>¿Qué es?</h4>
+
+        <p>
+            Este módulo modela la disminución de reservas de combustible
+            mediante ecuaciones diferenciales ordinarias.
+            Permite analizar cuánto tiempo puede mantenerse una reserva
+            antes de alcanzar niveles críticos.
+        </p>
+
+        <h4>Aplicación Histórica</h4>
+
+        <p>
+            Durante la Segunda Guerra Mundial el control de combustible
+            era fundamental para mantener operaciones militares y rutas
+            de abastecimiento.
+        </p>
+
+        <h4>Aplicación en Bolivia</h4>
+
+        <p>
+            Permite estudiar escenarios de escasez, aumento de consumo
+            y retrasos en el reabastecimiento de carburantes.
+        </p>
+
+        <hr>
+
+        <label>Reserva Inicial (Litros)</label>
+        <input
+            type="number"
+            id="reservaInicial"
+            class="form-control"
+            value="1000">
+
+        <br>
+
+        <label>Ingreso Diario</label>
+        <input
+            type="number"
+            id="entradaDiaria"
+            class="form-control"
+            value="100">
+
+        <br>
+
+        <label>Consumo Diario</label>
+        <input
+            type="number"
+            id="consumoDiario"
+            class="form-control"
+            value="150">
+
+        <br>
+
+        <label>Días a Simular</label>
+        <input
+            type="number"
+            id="diasSimulacion"
+            class="form-control"
+            value="20">
+
+        <br>
+
+        <label>Método Numérico</label>
+
+        <select id="metodoB" class="form-select">
+
+            <option value="euler">
+                Euler
+            </option>
+
+            <option value="heun">
+                Heun
+            </option>
+
+            <option value="rk4">
+                Runge-Kutta 4
+            </option>
+
+        </select>
+
+        <br>
+
+        <button
+            class="btn btn-primary w-100"
+            onclick="simularReserva()">
+
+            Simular Reserva
+
+        </button>
+
+        <hr>
+
+        <h4>Preguntas que responde</h4>
+
+        <ul>
+
+            <li>¿En cuántos días la reserva llega a un nivel crítico?</li>
+
+            <li>¿Qué ocurre si aumenta el consumo?</li>
+
+            <li>¿Qué ocurre si disminuye el abastecimiento?</li>
+
+            <li>¿Qué método ofrece mayor estabilidad?</li>
+
+            <li>¿Cuál es la diferencia entre Euler, Heun y RK4?</li>
+
+        </ul>
+
+        <hr>
+
+        <div id="resultadoB">
+
+            Esperando simulación...
+
+        </div>
+
+        <br>
+
+        <table class="table table-dark">
+
+            <thead>
+
+                <tr>
+                    <th>Día</th>
+                    <th>Reserva</th>
+                </tr>
+
+            </thead>
+
+            <tbody id="tablaB">
+
+            </tbody>
+
+        </table>
+
+        <br>
+
+        <canvas id="graficoB"></canvas>
+
+        <br>
+
+        <div id="conclusionB">
+
+            Esperando simulación.
+
+        </div>
+
+    </div>
+
+</section>
+<!-- AQUÍ PEGARÁS EL MÓDULO C --><section id="moduloC" class="container py-5">
+
+    <h2 class="section-title">
+        Módulo C — Evolución de Precios
+    </h2>
+
+    <div class="modulo-card">
+
+        <h4>¿Qué es?</h4>
+
+        <p>
+            Utiliza interpolación para estimar precios en días
+            donde no existen datos registrados.
+        </p>
+
+        <h4>Aplicación Histórica</h4>
+
+        <p>
+            Los modelos de interpolación permitían estimar consumos
+            y suministros cuando existían registros incompletos.
+        </p>
+
+        <h4>Aplicación en Bolivia</h4>
+
+        <p>
+            Permite estudiar la evolución de precios de productos
+            básicos en mercados nacionales.
+        </p>
+
+        <hr>
+
+        <label>Día a estimar</label>
+
+        <input
+            type="number"
+            id="diaInterpolar"
+            class="form-control"
+            value="12">
+
+        <br>
+
+        <label>Método</label>
+
+        <select id="metodoC" class="form-select">
+
+            <option value="lagrange">
+                Lagrange
+            </option>
+
+            <option value="newton">
+                Newton
+            </option>
+
+            <option value="spline">
+                Splines Cúbicos
+            </option>
+
+        </select>
+
+        <br>
+
+        <button
+            class="btn btn-primary w-100"
+            onclick="interpolarPrecio()">
+
+            Calcular Precio
+
+        </button>
+
+        <hr>
+
+        <div id="resultadoC">
+
+            Esperando cálculo...
+
+        </div>
+
+        <canvas id="graficoC"></canvas>
+
+        <div id="conclusionC">
+
+            Esperando simulación.
+
+        </div>
+
+    </div>
+
+</section>
+<!-- AQUÍ PEGARÁS EL MÓDULO D -->
+ <section id="moduloD" class="container py-5">
+
+    <h2 class="section-title">
+        Módulo D — Poder Adquisitivo Familiar
+    </h2>
+
+    <div class="modulo-card">
+
+        <h4>¿Qué es?</h4>
+
+        <p>
+            Calcula el gasto acumulado utilizando integración numérica.
+        </p>
+
+        <hr>
+
+        <label>Precio Día 1</label>
+        <input type="number" id="p1" class="form-control" value="8">
+
+        <label>Precio Día 5</label>
+        <input type="number" id="p2" class="form-control" value="10">
+
+        <label>Precio Día 10</label>
+        <input type="number" id="p3" class="form-control" value="13">
+
+        <label>Precio Día 15</label>
+        <input type="number" id="p4" class="form-control" value="16">
+
+        <label>Precio Día 20</label>
+        <input type="number" id="p5" class="form-control" value="19">
+
+        <label>Precio Día 30</label>
+        <input type="number" id="p6" class="form-control" value="22">
+
+        <br>
+
+        <label>Método</label>
+
+        <select id="metodoD" class="form-select">
+
+            <option value="trapecio">
+                Trapecio
+            </option>
+
+            <option value="simpson13">
+                Simpson 1/3
+            </option>
+
+            <option value="simpson38">
+                Simpson 3/8
+            </option>
+
+        </select>
+
+        <br>
+
+        <button
+            class="btn btn-primary w-100"
+            onclick="integracion()">
+
+            Calcular Gasto
+
+        </button>
+
+        <hr>
+
+        <div id="resultadoD">
+
+            Esperando cálculo...
+
+        </div>
+
+        <canvas id="graficoD"></canvas>
+
+        <div id="conclusionD"></div>
+
+    </div>
+
+</section>
+<!-- AQUÍ PEGARÁS EL MÓDULO E -->
+ <section id="moduloE" class="container py-5">
+
+    <h2 class="section-title">
+        Módulo E — Umbrales Críticos de Abastecimiento
+    </h2>
+
+    <div class="modulo-card">
+
+        <h4>¿Qué es?</h4>
+
+        <p>
+            Este módulo utiliza métodos numéricos para encontrar
+            puntos críticos donde un sistema cambia de comportamiento.
+        </p>
+
+        <h4>Aplicación Histórica</h4>
+
+        <p>
+            Durante la Segunda Guerra Mundial era importante
+            identificar niveles críticos de combustible,
+            suministros y recursos estratégicos.
+        </p>
+
+        <h4>Aplicación en Bolivia</h4>
+
+        <p>
+            Permite encontrar el punto donde los gastos superan
+            los ingresos o donde el abastecimiento deja de cubrir
+            la demanda.
+        </p>
+
+        <hr>
+
+        <h4>Función</h4>
+
+        <p>
+            f(x) = x³ - 4x - 9
+        </p>
+
+        <label>Método</label>
+
+        <select id="metodoE" class="form-select">
+
+            <option value="biseccion">
+                Bisección
+            </option>
+
+            <option value="newton">
+                Newton-Raphson
+            </option>
+
+            <option value="secante">
+                Secante
+            </option>
+
+        </select>
+
+        <br>
+
+        <button
+            class="btn btn-primary w-100"
+            onclick="resolverRaiz()">
+
+            Encontrar Raíz
+
+        </button>
+
+        <hr>
+
+        <div id="resultadoE">
+
+            Esperando cálculo...
+
+        </div>
+        <h4 class="mt-4">Tabla de Iteraciones</h4>
+
+<table class="table table-dark table-striped">
+
+    <thead>
+
+        <tr>
+            <th>Iteración</th>
+            <th>Valor</th>
+            <th>Error</th>
+        </tr>
+
+    </thead>
+
+    <tbody id="tablaE">
+
+    </tbody>
+
+</table>
+        <br>
+
+        <canvas id="graficoE"></canvas>
+
+        <hr>
+
+        <div id="conclusionE">
+
+            Aún no se ha ejecutado la simulación.
+
+        </div>
+
+    </div>
+
+</section>
+<!-- AQUÍ PEGARÁS EL MÓDULO F -->
+ <section id="moduloF" class="container py-5">
+
+    <h2 class="section-title">
+        Módulo F — Rumores y Sensibilidad del Sistema
+    </h2>
+
+    <div class="modulo-card">
+
+        <h4>¿Qué es?</h4>
+
+        <p>
+            Analiza cómo pequeños cambios en la información pueden
+            generar grandes cambios en la demanda.
+        </p>
+
+        <h4>Aplicación Histórica</h4>
+
+        <p>
+            Durante la guerra, la información errónea podía provocar
+            movimientos masivos de recursos y afectar toda la logística.
+        </p>
+
+        <h4>Aplicación en Bolivia</h4>
+
+        <p>
+            Los rumores sobre escasez pueden provocar compras
+            excesivas y aumentar artificialmente la demanda.
+        </p>
+
+        <hr>
+
+        <label>Demanda Normal</label>
+
+        <input
+            type="number"
+            id="demandaNormal"
+            class="form-control"
+            value="100">
+
+        <br>
+
+        <label>Incremento por Rumor (%)</label>
+
+        <input
+            type="number"
+            id="incrementoRumor"
+            class="form-control"
+            value="5">
+
+        <br>
+
+        <button
+            class="btn btn-primary w-100"
+            onclick="analizarRumor()">
+
+            Analizar Sistema
+
+        </button>
+
+        <hr>
+
+        <h4>Preguntas que responde</h4>
+
+        <ul>
+
+            <li>¿Qué pasa si la demanda aumenta un 5%?</li>
+
+            <li>¿El sistema es estable?</li>
+
+            <li>¿Existe sensibilidad excesiva?</li>
+
+            <li>¿Qué tan vulnerable es el mercado?</li>
+
+        </ul>
+
+        <hr>
+
+        <div id="resultadoF">
+
+            Esperando análisis...
+
+        </div>
+
+        <br>
+
+        <canvas id="graficoF"></canvas>
+
+        <br>
+
+        <div id="conclusionF">
+
+            Esperando simulación.
+
+        </div>
+
+    </div>
+
+</section>
+<!-- AQUÍ PEGARÁS EL MÓDULO G -->
+ <section id="moduloG" class="container py-5">
+
+    <h2 class="section-title">
+        Módulo G — Difusión del Descontento Social
+    </h2>
+
+    <div class="modulo-card">
+
+        <h4>¿Qué es?</h4>
+
+        <p>
+            Este modelo representa cómo una opinión o conflicto
+            puede propagarse dentro de una población.
+        </p>
+
+        <h4>Aplicación Histórica</h4>
+
+        <p>
+            Durante la Segunda Guerra Mundial la información,
+            propaganda y opinión pública tuvieron gran impacto
+            sobre la estabilidad social.
+        </p>
+
+        <h4>Aplicación en Bolivia</h4>
+
+        <p>
+            Permite analizar escenarios de protesta, diálogo
+            y estabilidad social mediante ecuaciones diferenciales.
+        </p>
+
+        <hr>
+
+        <label>Ciudadanos Neutrales N(0)</label>
+
+        <input
+            type="number"
+            id="N0"
+            class="form-control"
+            value="50">
+
+        <br>
+
+        <label>Manifestantes M(0)</label>
+
+        <input
+            type="number"
+            id="M0"
+            class="form-control"
+            value="10">
+
+        <br>
+
+        <label>Mediadores D(0)</label>
+
+        <input
+            type="number"
+            id="D0"
+            class="form-control"
+            value="5">
+
+        <br>
+
+        <label>Método</label>
+
+        <select id="metodoG" class="form-select">
+
+            <option value="heun">
+                Heun
+            </option>
+
+            <option value="rk4">
+                Runge-Kutta 4
+            </option>
+
+        </select>
+
+        <br>
+
+        <button
+            class="btn btn-primary w-100"
+            onclick="simularDifusion()">
+
+            Simular Sistema
+
+        </button>
+
+        <hr>
+
+        <h4>Preguntas que responde</h4>
+
+        <ul>
+
+            <li>¿El conflicto aumenta o disminuye?</li>
+
+            <li>¿Qué pasa si mejora el diálogo?</li>
+
+            <li>¿Qué ocurre si desaparecen los mediadores?</li>
+
+            <li>¿El sistema tiende a estabilizarse?</li>
+
+        </ul>
+
+        <hr>
+
+        <div id="resultadoG">
+
+            Esperando simulación...
+
+        </div>
+
+        <br>
+
+        <canvas id="graficoG"></canvas>
+
+        <br>
+
+        <div id="conclusionG">
+
+            Esperando simulación.
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ========================= -->
+<!-- CONCLUSIÓN GENERAL -->
+<!-- ========================= -->
+
+<section class="container py-5">
+
+    <h2 class="section-title">
+
+        Conclusión General
+
+    </h2>
+
+    <div class="modulo-card">
+
+        <p>
+
+            Los métodos numéricos constituyen herramientas
+            fundamentales para modelar sistemas complejos.
+            Su aplicación permite aproximar soluciones cuando
+            los problemas reales son demasiado difíciles de
+            resolver de forma exacta.
+
+        </p>
+
+        <p>
+
+            Los escenarios desarrollados muestran cómo técnicas
+            utilizadas históricamente durante la Segunda Guerra
+            Mundial continúan siendo útiles para analizar
+            situaciones económicas y sociales presentes en Bolivia.
+
+        </p>
+
+    </div>
+
+</section>
+
+<!-- Bootstrap -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- ChartJS -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<!-- JS -->
+<script src="script.js"></script>
+
+</body>
+</html>
